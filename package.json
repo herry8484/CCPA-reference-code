@@ -55,7 +55,7 @@
     "wdio-webpack-service": "^1.0.1",
     "webdriverio": "^4.13.1",
     "webpack": "^3.12.0",
-    "webpack-dev-server": "^2.11.5",
+    "webpack-dev-server": "^5.2.3",
     "webpack-merge": "^4.1.3"
   }
 }
